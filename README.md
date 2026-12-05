@@ -1,38 +1,38 @@
 ﻿# 🚨 Car Accident Detection using YOLOv4
 
-## Description
-A real-time car accident detection system using YOLOv4 object detection model. The system analyzes images to detect vehicle accidents using deep learning and computer vision techniques.
+![Python](https://img.shields.io/badge/Python-3.8+-3776AB?logo=python&logoColor=white)
+![YOLOv4](https://img.shields.io/badge/YOLOv4-OpenCV_DNN-5C3EE8?logo=opencv&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
 
-## Technologies Used
-- Python
-- YOLOv4 (Darknet)
-- OpenCV
-- NumPy
+A vehicle accident detection application using **YOLOv4** via OpenCV's DNN module. Users can select any traffic image through a GUI file picker (	kinter), and the script automatically downloads required YOLOv4 configuration/weights if they are not already present locally.
 
-## How to Run
-1. Clone the repository:
-   ```
-   git clone https://github.com/tabasam409/Car-Accident-Detection-YOLO.git
-   cd Car-Accident-Detection-YOLO
-   ```
-2. Install dependencies:
-   ```
-   pip install opencv-python numpy
-   ```
-3. Download YOLOv4 weights (246MB) from [here](https://github.com/AlexeyAB/darknet/releases/download/darknet_yolo_v3_optimal/yolov4.weights) and place in the project folder.
+![Sample Accident Input](accident.jpg)
 
-4. Run the detection:
-   ```
-   python accdnt.py
-   ```
+## ✨ Features
+- Automated download of yolov4.cfg, yolov4.weights, and coco.names on first run
+- Interactive image upload dialog via 	kinter
+- Object detection using cv2.dnn.readNet and Matplotlib/OpenCV visualization
 
-## Project Structure
-- `accdnt.py` - Main detection script
-- `yolov4.cfg` - YOLOv4 configuration file
-- `coco.names` - COCO dataset class names
-- `accident.jpg`, `accident1.webp`, `accident2.jpg` - Test images
+## 🛠️ Project Structure
+`	ext
+Car-Accident-Detection-YOLO/
+├── accdnt.py            # Main YOLOv4 detection script
+├── yolov4.cfg           # YOLOv4 network configuration
+├── coco.names           # COCO class labels
+├── accident.jpg         # Sample test image
+├── requirements.txt     # Python dependencies
+└── LICENSE              # MIT License
+`
 
-> **Note:** `yolov4.weights` is not included due to GitHub file size limits (246MB). Download separately.
+> **Note:** yolov4.weights (~246 MB) is excluded from Git due to GitHub's 100 MB file limit. Running python accdnt.py downloads it automatically.
 
-## Author
-**tabasam409**
+## 🚀 Getting Started
+`ash
+git clone https://github.com/tabasam409/Car-Accident-Detection-YOLO.git
+cd Car-Accident-Detection-YOLO
+pip install -r requirements.txt
+python accdnt.py
+`
+
+## 👤 Author
+**Tabasam Imdad** — [GitHub](https://github.com/tabasam409)
